@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<nav class="back"><a href="{{ '/' | relative_url }}">&larr; Fan Wang</a></nav>
+
+<article class="post">
+  <h1>{{ page.title }}</h1>
+  <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time></p>
+  {{ content }}
+</article>

@@ -1,0 +1,20 @@
+title: Fan Wang
+description: PhD student in Computer Science and Engineering at The Ohio State University, working on hardware security.
+author: Fan Wang
+email: wang.13244@osu.edu
+
+url: "https://fanwang10.github.io"
+baseurl: ""
+
+permalink: /blog/:year/:month/:day/:title/
+markdown: kramdown
+timezone: America/New_York
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
