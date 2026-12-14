@@ -1,50 +1,56 @@
 ---
 layout: default
 ---
-<header class="intro">
-  <h1>Fan Wang</h1>
-  <p class="subtitle">
-    PhD Student, Computer Science and Engineering<br>
-    The Ohio State University
-  </p>
-  <p class="links">
-    <a href="mailto:wang.13244@osu.edu">wang.13244@osu.edu</a>
-    <!-- Add more links when ready, e.g.:
-    · <a href="https://scholar.google.com/...">Google Scholar</a>
-    · <a href="https://github.com/...">GitHub</a>
-    -->
-  </p>
-</header>
+<div class="home">
+  <aside class="sidebar">
+    <img class="avatar" src="{{ '/assets/img/profile.png' | relative_url }}" alt="Fan Wang">
+    <h1>Fan Wang</h1>
+    <p class="subtitle">
+      PhD Student<br>
+      Computer Science and Engineering<br>
+      The Ohio State University
+    </p>
+    <p class="links">
+      <a href="mailto:wang.13244@osu.edu">wang.13244@osu.edu</a>
+      <!-- Add more links when ready, e.g.:
+      <br><a href="https://scholar.google.com/...">Google Scholar</a>
+      <br><a href="https://github.com/FanWang10">GitHub</a>
+      -->
+    </p>
+  </aside>
 
-<section>
-  <h2>About</h2>
-  <p>
-    I am a PhD student at The Ohio State University, advised by Prof. Carter Yagemann.
-    My research is in hardware security, with a focus on fault injection attacks and
-    electromagnetic (EM) side-channel analysis.
-  </p>
-</section>
+  <div class="content">
+    <section>
+      <h2>About</h2>
+      <p>
+        I am a PhD student at The Ohio State University, advised by Prof. Carter Yagemann.
+        My research is in hardware security, with a focus on fault injection attacks and
+        electromagnetic (EM) side-channel analysis.
+      </p>
+    </section>
 
-<section>
-  <h2>Research</h2>
-  <ul>
-    <li>Fault injection attacks and defenses on embedded systems</li>
-    <li>EM side-channel analysis for detecting and defending against attacks on machine learning systems</li>
-  </ul>
-</section>
+    <section>
+      <h2>Research</h2>
+      <ul>
+        <li>Fault injection attacks and defenses on embedded systems</li>
+        <li>EM side-channel analysis for detecting and defending against attacks on machine learning systems</li>
+      </ul>
+    </section>
 
-<section>
-  <h2>Blog</h2>
-  {% if site.posts.size > 0 %}
-  <ul class="posts">
-    {% for post in site.posts %}
-    <li>
-      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    </li>
-    {% endfor %}
-  </ul>
-  {% else %}
-  <p>No posts yet.</p>
-  {% endif %}
-</section>
+    <section>
+      <h2>Blog</h2>
+      {% if site.posts.size > 0 %}
+      <ul class="posts">
+        {% for post in site.posts %}
+        <li>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time>
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      <p>No posts yet.</p>
+      {% endif %}
+    </section>
+  </div>
+</div>

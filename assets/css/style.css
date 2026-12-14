@@ -105,3 +105,42 @@ blockquote {
   main.container { padding-top: 2.5rem; }
   .posts li { flex-direction: column; gap: 0; }
 }
+
+/* Home page: left sidebar layout */
+main.container:has(.home) { max-width: 960px; }
+
+.home {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.sidebar {
+  position: sticky;
+  top: 3rem;
+}
+
+.avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 1.25rem;
+}
+
+.sidebar h1 { font-size: 1.6rem; }
+.sidebar .subtitle { font-size: 0.95rem; }
+.sidebar .links { font-size: 0.9rem; word-break: break-all; }
+
+.content section:first-child h2 { margin-top: 0.4rem; }
+
+body:has(.home) .footer { max-width: 960px; }
+
+/* Phone: stack sidebar on top */
+@media (max-width: 720px) {
+  .home { grid-template-columns: 1fr; gap: 1.5rem; }
+  .sidebar { position: static; text-align: center; }
+  .avatar { margin: 0 auto 1rem; width: 120px; height: 120px; }
+}
